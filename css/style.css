@@ -49,22 +49,30 @@ main h5 {margin-top: 30px;}
 
 main p {margin-bottom: 20px;}
 
-.box {
-        display: flex;
+.box {display: flex;
         flex-flow: column;
-        height: 100%;
-    }
-    .box .header {
-       flex: 0 1 auto;
-    }
-    .box #app {
-        flex: 1 1 auto;
-    }
+        height: 100%;}
+   
+.box .header {flex: 0 1 auto;}
+
+    .box #app {flex: 1 1 auto;}
+
 #app{
   width:100%;
   height:600px;
   min-height:600px;
   position:relative;
+}
+
+/*week 2 */
+
+.portfolio-image {
+    width: 60%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 8px;
 }
 
 
