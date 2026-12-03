@@ -33,13 +33,11 @@
 
       <h3>Analysis</h3>
         <p>Upon examining both MEI and XML files i found many notable differences between the files themsevels, how they are used and how they formatted and structured.</p>
-        <br>
         <p>One noteable difference between MEI and XML are the file sizes</p>
         <ul>
             <li>XML file is 44,221 charachters the MEI file is 26,057 charachters. In size alone, the MEI file is nearly half the size of the XML file.
             This meand that, in terms of storage, the MEI file is easier to store and work with.</li>
         </ul>
-      <br>
       <p>Another difference between the XML and Mei files is how they are used</p>
       <ul>
         <li>XML is good at capturing what is on the page as it is. It is a great exchange format that you can then transfer to different programs that can read the file. However,
@@ -50,7 +48,8 @@
       <p>Coding difference between the XML and MEI files:</p>
       <ul>
         <li>In a XML file @note is the parent tag it hold and wraps the different information about the notes in the score. Whereas in an MEI file @note is the child tag and is wrapped by @layer and that is wraped by @staff and this is wrapped by the parent tag which is @measure this represents a bar withing the score. </li>
-        <li>Anothe coding difference is the representation of the notes.</li>
+        <li>Another coding difference is the representation of the notes. In MEI it is formatted so that all the information on the notes are held within the @notes tag this includes pitch, duration and octave. Whereas these are all nested within the @note tag in XML and are their own tag of information as there is @pitch tag a @octave tag and a @duration tag. </li>
+        <li>Another coding difference is how the information looks and is represented in each tag. In XML time duration is represented as @duration within an MEI file it is represented as @dur  </li>
       </ul>
     </div>
     <div id="app"></div>
