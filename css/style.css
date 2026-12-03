@@ -63,22 +63,25 @@ main p {margin-bottom: 20px;}
   min-height:600px;
   position:relative;}
 
-/*week 2 */
+/* Week 2 Images */
+
 .week-2 {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
-    max-width: 800px;
+    width: 100%;
+    max-width: 750px;
     margin: 30px auto;
     justify-items: center;
+    align-items: start;
 }
 
 .week-2 img {
     width: 100%;
     max-width: 350px;
     height: auto;
-    margin: 0;
     display: block;
+    margin: 0;
 }
 
 .week-2 img:last-child {
