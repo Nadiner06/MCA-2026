@@ -65,14 +65,25 @@ main p {margin-bottom: 20px;}
 }
 
 /*week 2 */
-
 .week-2 {
-    width: 60%;
-    max-width: 800px;
+    width: 100%;
+    margin: 30px auto;}
+
+.top-images {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;}
+
+.bottom-image {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;}
+
+.week-2 img {
+    width: 45%;
     height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 8px;
-}
+    border-radius: 8px;}
+
 
 
