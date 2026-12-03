@@ -43,9 +43,11 @@ main {max-width: 1100px;
     line-height: 1.6;}
 
 main h1 {font-size: 32px;
-    margin-bottom: 20px;}
+    margin-bottom: 20px;
+        color: #FFD166;}
 
-main h5 {margin-top: 30px;}
+main h5 {margin-top: 30px;
+        color:#FFD166}
 
 main p {margin-bottom: 20px;}
 
@@ -81,7 +83,7 @@ main p {margin-bottom: 20px;}
     height: auto;
     display: block;
     margin: 0;
-    border: 2px solid #1D3557;
+    border: 2px solid #FFD166;
     border-radius: 5px;
     box-sizing: border-box;}
 
