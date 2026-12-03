@@ -73,8 +73,7 @@ main p {margin-bottom: 20px;}
     max-width: 750px;
     margin: 30px auto;
     justify-items: center;
-    align-items: start;
-}
+    align-items: start;}
 
 .week-2 img {
     width: 100%;
@@ -82,11 +81,12 @@ main p {margin-bottom: 20px;}
     height: auto;
     display: block;
     margin: 0;
-}
+    border: 2px solid #1D3557;
+    border-radius: 5px;
+    box-sizing: border-box;}
 
 .week-2 img:last-child {
     grid-column: 1 / 3;
-    justify-self: center;
-}
+    justify-self: center;}
 
 
