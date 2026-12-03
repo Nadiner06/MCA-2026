@@ -61,29 +61,29 @@ main p {margin-bottom: 20px;}
   width:100%;
   height:600px;
   min-height:600px;
-  position:relative;
-}
+  position:relative;}
 
 /*week 2 */
 .week-2 {
-    width: 40%;
-    margin: 30px auto;}
-
-.top-images {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 20px;}
-
-.bottom-image {
-    display: flex;
-    justify-content: center;
-    margin-top: 20px;}
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 800px;
+    margin: 30px auto;
+    justify-items: center;
+}
 
 .week-2 img {
-    width: 45%;
+    width: 100%;
+    max-width: 350px;
     height: auto;
-    border-radius: 8px;}
+    margin: 0;
+    display: block;
+}
 
+.week-2 img:last-child {
+    grid-column: 1 / 3;
+    justify-self: center;
+}
 
 
