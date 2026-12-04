@@ -163,3 +163,28 @@ main .piano-roll-text h5 {
 .pitch-histogram-text h5 {
     margin-top: 0;}
 
+/* Scatter Plot Layout */
+
+.scatter-plot-of-pitches {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    margin: 30px auto;}
+
+.scatter-plot-of-pitches img {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.scatter-plot-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+.scatter-plot-text h5 {
+    margin-top: 0;}
+
