@@ -138,3 +138,28 @@ main .piano-roll-text {
 main .piano-roll-text h5 {
     margin-top: 0;}
 
+/* Pitch Histogram Layout */
+
+.pitch-histogram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    margin: 30px auto;}
+
+.pitch-histogram img {
+    width: 45%;
+    max-width: 500px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.pitch-histogram-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+.pitch-histogram-text h5 {
+    margin-top: 0;}
+
