@@ -188,3 +188,38 @@ main .piano-roll-text h5 {
 .scatter-plot-text h5 {
     margin-top: 0;}
 
+/*Week 8*/
+
+/* Music Metadata Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+    margin: 30px auto;}
+
+.music-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+    line-height: 1.5;}
+
+.music-table th {
+    background-color: #1D3557;
+    color: white;
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #1D3557;
+    border-bottom: 3px solid #FFD166;}
+
+.music-table td {
+    padding: 10px;
+    border: 1px solid #1D3557;
+    text-align: left;
+    vertical-align: top;}
+
+.music-table tr:nth-child(even) {
+    background-color: #F2F4F7;}
+
+.music-table tbody tr:hover {
+    background-color: #FFF4D6;}
+
