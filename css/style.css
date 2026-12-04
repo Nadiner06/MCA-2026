@@ -167,7 +167,7 @@ main .piano-roll-text h5 {
 
 .scatter-plot-of-pitches {
     display: flex;
-    flex-direction: row-reverse;
+    flex-direction: row;;
     align-items: center;
     gap: 30px;
     width: 100%;
