@@ -110,6 +110,27 @@ main p {margin-bottom: 20px;}
     justify-self: center;}
 
 
-/*Week 3*/
+/*Week 4*/
+
+.piano-roll {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 30px 0;}
+
+.piano-roll img {
+    width: 50%;
+    min-width: 0;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;
+    box-sizing: border-box;}
+
+.piano-roll-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+.piano-roll-text h5 {margin-top: 0;}
 
 
