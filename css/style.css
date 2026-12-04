@@ -1,11 +1,11 @@
 /* Add your own CSS rules here */
+h1 {color:#1D3557;}
+
 #description {
-  margin: 0 0 1em 0;
-}
+  margin: 0 0 1em 0;}
 
 tei-teiHeader {
-  display: none;
-}
+  display: none;}
 
 body {margin: 0;
     font-family: Arial, sans-serif;}
