@@ -323,3 +323,65 @@ img[onclick]:hover {
     border: none;
     cursor: pointer;}
 
+/*Week 9*/
+
+.week9-house {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    margin: 30px auto;}
+
+.week9-house img {
+    width: 50%;
+    max-width: 550px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.week9-house-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+.week9-chachki {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    margin: 30px auto;}
+
+.week9-chachki img {
+    width: 50%;
+    max-width: 550px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.week9-chachki-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+.week-kevin {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 90%;
+    margin: 30px auto;}
+
+.week9-kevin img {
+    width: 50%;
+    max-width: 550px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.week9-kevin-text {
+    flex: 1;
+    min-width: 0;
+    text-align: right;}
+
