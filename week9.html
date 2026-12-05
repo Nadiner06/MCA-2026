@@ -27,7 +27,7 @@
       <p>For this weeks task I took the audio tracks from last week and put them through SonicVisualiser, I then through SoncicVisualiser created a Spectogram, a Mel Frequency Cepstral Coefficents and a Chromagram</p>
 
       <div class="week9-house">
-        <img src="data/wee9_house.png" alt="Week 9 SonicVisualiser">
+        <img src="data/wee9_house.png" alt="Week 9 SonicVisualiser" onclick="openImage(this)">
         <div class ="week9-house-text">
           <p><b>It's Just a House SonicVisualiser analysis</b></p>
         </div>
@@ -37,16 +37,35 @@
         <div class="week9-chachki-text">
           <p><b>52 Chachki Place SonicVisulaiser Analysis</b></p>
         </div>
-        <img src="data/week9_chachki.png" alt="Week 9 SonicVisualiser">
+        <img src="data/week9_chachki.png" alt="Week 9 SonicVisualiser" onclick="openImage(this)">
       </div>
 
       <div class="week9-kevin">
-        <img src="data/week9_kevin.png" alt="Week 9 SonicVisualiser">
+        <img src="data/week9_kevin.png" alt="Week 9 SonicVisualiser" onclick="openImage(this)">
         <div class="week9-kevin-text">
           <p><b>Kevin Beak'n SonicVisualiser Analysis</b></p>
         </div>
       </div>
       
     </main>
+
+    <dialog id="lightbox" onclick="if(event.target === this) this.close()">
+
+    <button class="close-lightbox"
+            onclick="this.closest('dialog').close()"
+            aria-label="Close image">&times;</button>
+
+    <img id="lightbox-image" alt="">
+
+</dialog>
+
+<script>
+function openImage(image) {
+    const enlarged = document.getElementById("lightbox-image");
+    enlarged.src = image.src;
+    enlarged.alt = image.alt;
+    document.getElementById("lightbox").showModal();
+}
+</script>
   </body>
 </html>
