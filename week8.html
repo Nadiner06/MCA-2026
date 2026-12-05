@@ -95,7 +95,7 @@
         <p>I then took the WAV files of my 3 chosen audio and put them through SonicVisualiser to create spectograms. These are the three spectograms that was produced</p>
 
       <div class="house-spectogram">
-        <img src="data/week8_house.png" alt="House Spectogram">
+        <img src="data/week8_house.png" alt="House Spectogram" onclick="openImage(this)">
         <div class="house-text">
           <p><b>It's Just a House Spectogram</b></p>
         </div>
@@ -105,11 +105,11 @@
         <div class="chachki-text">
           <p><b>52 Chachki Place</b></p>
         </div>
-        <img src="data/week8_chachki.png">
+        <img src="data/week8_chachki.png" alt="Chachki Spectogram" onclick="openImage(this)">
       </div>
 
       <div class="kevin-spectogram">
-        <img src="data/week8_kevin.png">
+        <img src="data/week8_kevin.png" alt="Kevin Spectogram" onclick="openImage(this)">
         <div class="kevin-text">
           <p><b>Kevin Beak'n</b></p>
         </div>
@@ -118,5 +118,24 @@
       <h5>Analysis</h5>
     
     </main>
+<!-- AI was used to help with the javascript -->
+    <dialog id="lightbox" onclick="if(event.target === this) this.close()">
+
+    <button class="close-lightbox"
+            onclick="this.closest('dialog').close()"
+            aria-label="Close image">&times;</button>
+
+    <img id="lightbox-image" alt="">
+
+</dialog>
+
+<script>
+function openImage(image) {
+    const enlarged = document.getElementById("lightbox-image");
+    enlarged.src = image.src;
+    enlarged.alt = image.alt;
+    document.getElementById("lightbox").showModal();
+}
+</script>
   </body>
 </html>
