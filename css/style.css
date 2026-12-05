@@ -385,3 +385,13 @@ img[onclick]:hover {
     min-width: 0;
     text-align: right;}
 
+.week9-house img,
+.week9-chachki img,
+.week9-kevin img {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;}
+
+.week9-house img:hover,
+.week9-chachki img:hover,
+.week9-kevin img:hover {
+    transform: scale(1.02);}
