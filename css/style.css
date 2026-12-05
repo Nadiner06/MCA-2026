@@ -435,3 +435,32 @@ img[onclick]:hover {
     width: 100%;
     margin: 30px auto;
     align-items: start;}
+
+
+/*WEEK 10*/
+
+.similarity-graph{
+    display:flex;
+    justify-content:center;
+    margin:20px auto;}
+
+.similarity-graph img{
+    width: 70%;
+    max-width: 700px;
+    height:auto;
+    border:2px solid #1D3557;
+    border-radius:5px;}
+
+.similarity-matrix{
+    display:grid;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+    gap:20px;
+    margin:20px auto;
+    align-items:start;}
+
+.similarity-matrix img{
+    width:100%;
+    height:auto;
+    border:2px solid #1D3557;
+    border-radius:5px;
+    box-sizing: border-box;}
