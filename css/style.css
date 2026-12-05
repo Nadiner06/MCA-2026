@@ -481,3 +481,18 @@ img[onclick]:hover {
     box-sizing:border-box;
     display:block;}
 
+.transcribed-score{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    align-items:flex-start;
+    gap:20px;
+    width:100%;
+    margin: 20px auto;}
+/* I used AI to help me here with the layout it wasn't giving me the correct layout - My prompt was "I want my layout 3 above and 2 below why is my code not working out"*/
+.transcribed-score img{
+    width:calc((100% - 40px) / 3);
+    height:auto;
+    border:2px solid #1D3557;
+    border-radius:5px;
+    box-sizing:border-box;}
