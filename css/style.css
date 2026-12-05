@@ -395,3 +395,27 @@ img[onclick]:hover {
 .week9-chachki img:hover,
 .week9-kevin img:hover {
     transform: scale(1.02);}
+
+
+.house-visualisations {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+    margin: 30px auto;
+    align-items: start;}
+
+.visualisation-item {
+    text-align: center;}
+
+.visualisation-item img {
+    width: 100%;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;
+    box-sizing: border-box;
+    display: block;}
+
+.visualisation-item p {
+    margin-top: 10px;
+    text-align: center;}
