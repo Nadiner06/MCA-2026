@@ -245,4 +245,24 @@ main .piano-roll-text h5 {
     min-width: 0;
     text-align: left;}
 
+.kevin-spectogram {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 75%;
+    margin: 30px auto;}
+
+.kevin-spectogram img {
+    width: 50%;
+    max-width: 550px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.kevin-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
 
