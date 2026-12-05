@@ -285,5 +285,41 @@ main .piano-roll-text h5 {
     min-width: 0;
     text-align: left;}
 
+/* Clickable Images - AI was used to help with the code within this section - My prompt was an image of my code and i asked how do i perform a zoom in of my image*/
 
+img[onclick] {
+    cursor: zoom-in;
+    transition: transform 0.3s ease;}
+
+img[onclick]:hover {
+    transform: scale(1.03);}
+
+#lightbox {
+    border: none;
+    padding: 0;
+    margin: auto;
+    background: transparent;
+    max-width: 95vw;
+    max-height: 95vh;}
+
+#lightbox::backdrop {
+    background-color: rgba(0, 0, 0, 0.95);}
+
+#lightbox-image {
+    display: block;
+    max-width: 90vw;
+    max-height: 85vh;
+    width: auto;
+    height: auto;
+    object-fit: contain;}
+
+.close-lightbox {
+    position: fixed;
+    top: 20px;
+    right: 30px;
+    font-size: 40px;
+    color: white;
+    background: transparent;
+    border: none;
+    cursor: pointer;}
 
