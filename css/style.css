@@ -464,3 +464,20 @@ img[onclick]:hover {
     border:2px solid #1D3557;
     border-radius:5px;
     box-sizing: border-box;}
+
+.original-score{
+    display:grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap:20px;
+    width:100%;
+    margin:20px auto;
+    align-items:start;}
+
+.original-score img{
+    width:100%;
+    height: auto;
+    border:2px solid #1D3557;
+    border-radius: 5px;
+    box-sizing:border-box;
+    display:block;}
+
