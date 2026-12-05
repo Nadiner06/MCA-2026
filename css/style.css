@@ -223,3 +223,26 @@ main .piano-roll-text h5 {
 .music-table tbody tr:hover {
     background-color: #FFF4D6;}
 
+/*spectograms*/
+
+.house-spectogram {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    width: 75%;
+    margin: 30px auto;}
+
+.house-spectogram img {
+    width: 50%;
+    max-width: 550px;
+    height: auto;
+    border: 2px solid #1D3557;
+    border-radius: 5px;}
+
+.house-text {
+    flex: 1;
+    min-width: 0;
+    text-align: left;}
+
+
