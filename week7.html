@@ -26,9 +26,32 @@
       <h3>Task 1</h3>
       <p>This week I began by updating my MEI file so that it contained the metadata i needed for example the publishing details and availability details of the piece of music I am working with.
       The updataed MEI file can be downloaded here:</p>
+      <a href=
 
       <h3>Task 2</h3>
       <p>I then put this file through and rendered it on Veorvio HTML.</p>
+      <div id="app"></div>
+        
+<script type="module">
+    import 'https://editor.verovio.org/javascript/app/verovio-app.js';
+
+    const app = new Verovio.App(
+        document.getElementById("app"), {}
+    );
+
+    fetch("data/married_life_finished_w7.mei")
+        .then(response => {
+            if (!response.ok) {
+                throw new Error("MEI file could not be loaded");
+            }
+            return response.text();
+        })
+        .then(text => {
+            app.loadData(text);
+        })
+        .catch(error => console.error(error));
+</script>
+
     </main>
   </body>
 </html>
